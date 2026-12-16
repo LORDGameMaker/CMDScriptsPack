@@ -7,4 +7,6 @@ Every version - new script/scripts, every hotfix - fixing non-working or working
 
 I will build and develop this project on my own.. :>
 
-!! - im from Russia, and for this desc im used google translator.. :_)
+!! - im from Russia, and for this desc im used google translator.. :_
+
+16.12.2026: Project closed...
